@@ -13,17 +13,6 @@ iOS / iPadOS 向けの Quick Share (Nearby Share) クライアント。
 | QR ペアリング (送信側) | ✅ |
 | QR ペアリング (受信側) | ✅ v1.18.0 で復活 |
 
-## ⚠️ SideStore でインストールしてください
-
-**LiveContainer では動きません。** ホスト側の `NSBonjourServices` 許可リストに
-`_FC9F5ED42C8A._tcp` が無いためです。Local Network や写真ライブラリの
-**権限そのものは LiveContainer でも取得できます**が、Bonjour の
-サービスタイプ許可リストだけはゲスト側の宣言がマージされません。
-
-LiveContainer 上で動かしたい場合は
-[`docs/LiveContainer-patch.md`](docs/LiveContainer-patch.md) の手順で
-2 行追加して自前ビルドしてください。
-
 ## 画面構成
 
 ```
